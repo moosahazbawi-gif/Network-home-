@@ -7,3 +7,34 @@ section{padding:85px 20px}.standalone-service{padding-top:20px}.standalone-servi
 form{margin-top:18px}.auth-card{max-width:520px;margin:130px auto 70px}.input,input,textarea,select{width:100%;padding:14px 16px;margin:7px 0;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:12px;color:#fff;outline:none;font:inherit}select option{background:#0d1320;color:#fff}input:focus,textarea:focus,select:focus{border-color:rgba(57,217,255,.55);box-shadow:0 0 0 3px rgba(57,217,255,.08)}.soft-rule{margin:22px 0;border:0;border-top:1px solid var(--line)}.form-status{min-height:30px;margin-top:12px}.form-status.success{color:#86eaff}.form-status.error{color:#ff91a8}
 .request-layout{grid-template-columns:minmax(0,1.4fr) minmax(240px,.6fr)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.stat{font-size:34px;font-weight:800}.muted{color:var(--muted)}.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan);margin-left:7px}
 @media(max-width:720px){.standalone-service-inner{flex-direction:column;align-items:stretch;text-align:center}.navbar{top:8px}.navbar ul{display:none}.nav-btn{padding:8px 12px}.hero{min-height:70vh;padding-top:125px}.compact-hero{min-height:52vh}.hero h1{font-size:42px}section{padding:65px 16px}.card{padding:21px}.request-layout{grid-template-columns:1fr}}
+
+/* تنسيق قائمة اختيار اللغات المتناسق مع تصميم المنصة */
+.language-switcher {
+    display: inline-flex;
+    align-items: center;
+}
+
+.language-switcher select {
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid var(--line);
+    color: var(--text);
+    padding: 8px 14px;
+    border-radius: 12px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.language-switcher select:hover,
+.language-switcher select:focus {
+    border-color: rgba(57, 217, 255, 0.35);
+    box-shadow: 0 12px 35px rgba(57, 217, 255, `.1`);
+}
+
+.language-switcher select option {
+    background: #0d1320;
+    color: #fff;
+    padding: 10px;
+}
